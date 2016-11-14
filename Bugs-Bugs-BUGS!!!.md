@@ -18,3 +18,5 @@
   stimulus to the user about how their purchase failed
 * The player wants to sell stock but has no stock. The system should alert the player that
   the sale failed, and not modify their wallet. 
+* The player wants to buy or sell stock before the round has started. 
+
