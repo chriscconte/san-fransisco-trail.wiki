@@ -1,3 +1,7 @@
+
+## Black Box
+These are boundary conditions organized by class. They are black box because they only depend on our actual classes and what is actually supposed to happen with our code. These are all individually parsed and have corresponding test cases enumerated on our issues tab.
+
 ### Class GameController Boundary Conditions:
 * The string "name" has a length that is too long to display properly.
   The system should not overflow displaying, instead should have ellipsis
