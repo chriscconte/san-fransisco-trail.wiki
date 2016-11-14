@@ -1,7 +1,3 @@
-## Tests:
-  We need to expand on our black box testing. This is expanded upon in our issues tab.
-
-
 ### Class GameController Boundary Conditions:
 * The string "name" has a length that is too long to display properly.
   The system should not overflow displaying, instead should have ellipsis
@@ -20,7 +16,3 @@
   the sale failed, and not modify their wallet. 
 * The player wants to buy or sell stock before the round has started. 
 * The player wants to buy or sell stock before the round has ended. 
-
-
-## Misc:
-  We need to expand on our black box testing. This is expanded upon in our issues tab.
