@@ -16,3 +16,5 @@
   the sale failed, and not modify their wallet. 
 * The player wants to buy or sell stock **before** the round has started. 
 * The player wants to buy or sell stock **after** the round has ended. 
+
+We expanded these boundary conditions into test cases, which can be found [here](https://github.com/chriscconte/san-fransisco-trail/blob/master/test/test-game-server.js).
