@@ -1,8 +1,8 @@
 ####InvestPhase.js JSLint Problems
 
-*1	Expected exactly one space between 'function' and '('.	(function() {
+1	Expected exactly one space between 'function' and '('.	(function() {
 
-*3	Missing 'use strict' statement.	var InvestPhase = function(config) {
+3	Missing 'use strict' statement.	var InvestPhase = function(config) {
 
 3	Expected 'var' at column 5, not column 3.	var InvestPhase = function(config) {
 
@@ -97,53 +97,106 @@
 
 ####HuntPhase.js JSLint Problems
 1	Expected exactly one space between 'function' and '('.	(function() {
+
 3	Missing 'use strict' statement.	var HuntPhase = function(config) {
+
 3	Expected 'var' at column 5, not column 3.	var HuntPhase = function(config) {
+
 3	Expected exactly one space between 'function' and '('.	var HuntPhase = function(config) {
+
 5	Expected 'var' at column 13, not column 5.	var wallet = config.wallet;
+
 6	Expected 'var' at column 13, not column 5.	var level = config.level;
+
 6	Combine this with the previous 'var' statement.	var level = config.level;
+
 8	Expected 'var' at column 13, not column 5.	var opportunityToNext = 100;
+
 8	Combine this with the previous 'var' statement.	var opportunityToNext = 100;
+
 9	Expected 'var' at column 13, not column 5.	var finished = false;
+
 9	Combine this with the previous 'var' statement.	var finished = false;
+
 10	Expected 'var' at column 13, not column 5.	var begin = false;
+
 10	Combine this with the previous 'var' statement.	var begin = false;
+
 11	Expected 'var' at column 13, not column 5.	var currentWord = null;
+
 11	Combine this with the previous 'var' statement.	var currentWord = null;
+
 12	Expected 'var' at column 13, not column 5.	var dictionary = [
+
 12	Combine this with the previous 'var' statement.	var dictionary = [
+
 13	Expected '{' at column 21, not column 7.	{
+
 14	Expected 'word' at column 25, not column 9.	word: "att",
+
 15	Expected 'score' at column 25, not column 9.	score: 10
+
 16	Expected '}' at column 21, not column 7.	},
+
 17	Expected '{' at column 21, not column 7.	{
+
 18	Expected 'word' at column 25, not column 9.	word: "verizon",
+
 19	Expected 'score' at column 25, not column 9.	score: 20
+
 20	Expected '}' at column 21, not column 7.	},
+
 21	Expected '{' at column 21, not column 7.	{
+
 22	Expected 'word' at column 25, not column 9.	word: "apple",
+
 23	Expected 'score' at column 25, not column 9.	score: 10
+
 24	Expected '}' at column 21, not column 7.	},
+
 25	Expected '{' at column 21, not column 7.	{
+
 26	Expected 'word' at column 25, not column 9.	word: "amazon",
+
 27	Expected 'score' at column 25, not column 9.	score: 10
+
 28	Expected '}' at column 21, not column 7.	},
+
 29	Expected '{' at column 21, not column 7.	{
+
 30	Expected 'word' at column 25, not column 9.	word: "microsoft",
+
 31	Expected 'score' at column 25, not column 9.	score: 20
+
 32	Expected '}' at column 21, not column 7.	},
+
 33	Expected '{' at column 21, not column 7.	{
+
 34	Expected 'word' at column 25, not column 9.	word: "alphabet",
+
 35	Expected 'score' at column 25, not column 9.	score: 20
+
 36	Expected '}' at column 21, not column 7.	},
+
 37	Expected '{' at column 21, not column 7.	{
+
 38	Expected 'word' at column 25, not column 9.	word: "twitter",
+
 39	Expected 'score' at column 25, not column 9.	score: 15
+
 40	Expected '}' at column 21, not column 7.	},
+
 41	Expected '{' at column 21, not column 7.	{
+
 42	Expected 'word' at column 25, not column 9.	word: "comcast",
+
 43	Expected 'score' at column 25, not column 9.	score: 10
+
 44	Expected '}' at column 21, not column 7.	}
+
 45	Expected ']' at column 17, not column 5.	];
+
 45	Too many errors. (49% scanned).	];
+
+
+
