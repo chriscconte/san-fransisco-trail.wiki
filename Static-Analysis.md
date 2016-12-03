@@ -201,6 +201,6 @@
 
 ----------------------------------------------------------------------------------------------------------------
 
-All of these issues have been resolved. 
+All of these issues have been resolved; by this I mean that we learned in class that no matter what most static analyzers will still find issue with your code, even after you have fixed them. So we fixed all the fixable issues.
 
 
