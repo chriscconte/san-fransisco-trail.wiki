@@ -81,10 +81,6 @@ Combine this with the previous 'var' statement.	var beginTime = 0;
 
 5	Combine this with the previous 'var' statement.	var GameController = function(config) {
 
-5	Expected exactly one space between 'function' and '('.	var GameController = function(config) {
-
-5	Unexpected '(space)'.	var GameController = function(config) {
-
 8	Combine this with the previous 'var' statement.	var name = config.name || 'Player';
 
 10	Combine this with the previous 'var' statement.	var score = 0;
@@ -109,10 +105,6 @@ Combine this with the previous 'var' statement.	var beginTime = 0;
 
 145	Expected '=' at column 7, not column 21.	return wallet = value;
 
-145	Expected an identifier and instead saw '='.	return wallet = value;
-
-As with any LINTer there are always issues which one may choose to ignore, for the sake of following a specific convention within our chosen style guide. JSLINT complains about our use of multiple var statements, where they could be combined into one. However the node.js style guide we follow (https://github.com/felixge/node-style-guide) says to not use a single var. As well with the syntax of node.js our LINTer was very active in trying to enforce laws that didn't apply or otherwise would take us away from proper coding conventions. For example in our module declarations they look similar enough to normal ones that our LINTer was enforcing semicolons: Expected ';' and instead saw 'gc' where optional semicolons are typically required and are so in our style guide. 
-
-
+As with any LINTer there are always issues which one may choose to ignore, for the sake of following a specific convention within our chosen style guide. JSLINT complains about our use of multiple var statements, where they could be combined into one. However the node.js style guide we follow (https://github.com/felixge/node-style-guide) says to not use a single var. While it does sacrifice concision, it facilitates reordering of code. It also looks a little cleaner because the variable names all start on the same column and are thus easier to read. As well with the syntax of node.js our LINTer was very active in trying to enforce laws that didn't apply or otherwise would take us away from proper coding conventions. For example in our module declarations they look similar enough to normal ones that our LINTer was enforcing semicolons: Expected ';' and instead saw 'gc' where optional semicolons are typically required and are so in our style guide. Javascript will compile the same with or without those semicolons, however we think that semicolons are best left universal for the sake of consistency. Further, JSLINT guesses at things that could cause compilation errors, or have unreached values, but occasionally gets them wrong.
 
 
