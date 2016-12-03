@@ -1,10 +1,8 @@
 ####InvestPhase.js JSLint Problems
 
-####InvestPhase.js JSLint Problems
+*1	Expected exactly one space between 'function' and '('.	(function() {
 
-1	Expected exactly one space between 'function' and '('.	(function() {
-
-3	Missing 'use strict' statement.	var InvestPhase = function(config) {
+*3	Missing 'use strict' statement.	var InvestPhase = function(config) {
 
 3	Expected 'var' at column 5, not column 3.	var InvestPhase = function(config) {
 
