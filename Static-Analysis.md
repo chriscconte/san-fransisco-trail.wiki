@@ -1,4 +1,4 @@
-####InvestPhase.js JSLint Problems
+####InvestPhase.js JSLint Output (Problems)
 
 1	Expected exactly one space between 'function' and '('.	(function() {
 
@@ -96,7 +96,8 @@
 
 ----------------------------------------------------------------------------------------------------------------
 
-####HuntPhase.js JSLint Problems
+####HuntPhase.js JSLint Output (Problems)
+
 1	Expected exactly one space between 'function' and '('.	(function() {
 
 3	Missing 'use strict' statement.	var HuntPhase = function(config) {
