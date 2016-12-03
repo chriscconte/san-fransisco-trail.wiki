@@ -1,52 +1,99 @@
 ####InvestPhase.js JSLint Problems
 
+####InvestPhase.js JSLint Problems
+
 1	Expected exactly one space between 'function' and '('.	(function() {
 
 3	Missing 'use strict' statement.	var InvestPhase = function(config) {
+
 3	Expected 'var' at column 5, not column 3.	var InvestPhase = function(config) {
+
 3	Expected exactly one space between 'function' and '('.	var InvestPhase = function(config) {
+
 5	Expected 'var' at column 13, not column 5.	var wallet = config.wallet;
+
 6	Expected 'var' at column 13, not column 5.	var level = config.level;
+
 6	Combine this with the previous 'var' statement.	var level = config.level;
+
 8	Expected 'var' at column 13, not column 5.	var beginTime = 0;
+
 8	Combine this with the previous 'var' statement.	var beginTime = 0;
+
 9	Expected 'var' at column 13, not column 5.	var finished = false;
+
 9	Combine this with the previous 'var' statement.	var finished = false;
+
 10	Expected 'var' at column 13, not column 5.	var begin = false;
+
 10	Combine this with the previous 'var' statement.	var begin = false;
+
 11	Expected 'var' at column 13, not column 5.	var stockPrice = Math.random() * 300;
+
 11	Combine this with the previous 'var' statement.	var stockPrice = Math.random() * 300;
+
 12	Expected 'var' at column 13, not column 5.	var stockCount = 0;
+
 12	Combine this with the previous 'var' statement.	var stockCount = 0;
+
 14	Expected 'var' at column 13, not column 5.	var ip = {};
+
 14	Combine this with the previous 'var' statement.	var ip = {};
+
 16	Expected 'ip' at column 13, not column 5.	ip.getWallet = function () {
+
 17	Expected 'return' at column 17, not column 7.	return wallet;
+
 18	Expected '}' at column 13, not column 5.	}
+
 18	Expected ';' and instead saw 'ip'.	}
+
 20	Expected 'ip' at column 13, not column 5.	ip.getStockPrice = function () {
+
 21	Expected 'return' at column 17, not column 7.	return stockPrice;
+
 22	Expected '}' at column 13, not column 5.	}
+
 22	Expected ';' and instead saw 'ip'.	}
+
 24	Expected 'ip' at column 13, not column 5.	ip.getStockCount = function () {
+
 25	Expected 'return' at column 17, not column 8.	return stockCount;
+
 26	Expected '}' at column 13, not column 5.	}
+
 26	Expected ';' and instead saw 'ip'.	}
+
 28	Expected 'ip' at column 13, not column 5.	ip.addPoint = function() {
+
 28	Expected exactly one space between 'function' and '('.	ip.addPoint = function() {
+
 29	Expected 'var' at column 17, not column 7.	var delta = (Math.random() - 0.5) * 120;
+
 30	Expected 'var' at column 17, not column 7.	var newPrice = Math.abs(stockPrice + delta);
+
 30	Combine this with the previous 'var' statement.	var newPrice = Math.abs(stockPrice + delta);
+
 32	Expected 'if' at column 17, not column 7.	if (newPrice > 1000) {
+
 33	Expected 'newPrice' at column 21, not column 9.	newPrice = newPrice - 2 * delta;
+
 34	Expected '}' at column 17, not column 7.	};
+
 34	Missing space between '}' and ';'.	};
+
 34	Unexpected ';'.	};
+
 35	Expected 'return' at column 17, not column 7.	return stockPrice = Math.round(newPrice, 2);
+
 35	Expected ';' and instead saw '='.	return stockPrice = Math.round(newPrice, 2);
+
 35	Unreachable '=' after 'return'.	return stockPrice = Math.round(newPrice, 2);
+
 35	Expected '=' at column 17, not column 25.	return stockPrice = Math.round(newPrice, 2);
+
 35	Expected an identifier and instead saw '='.	return stockPrice = Math.round(newPrice, 2);
+
 35	Stopping. (44% scanned).	return stockPrice = Math.round(newPrice, 2);
 
 
