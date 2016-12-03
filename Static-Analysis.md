@@ -94,6 +94,7 @@
 
 35	Stopping. (44% scanned).	return stockPrice = Math.round(newPrice, 2);
 
+----------------------------------------------------------------------------------------------------------------
 
 ####HuntPhase.js JSLint Problems
 1	Expected exactly one space between 'function' and '('.	(function() {
@@ -198,5 +199,8 @@
 
 45	Too many errors. (49% scanned).	];
 
+----------------------------------------------------------------------------------------------------------------
+
+All of these issues have been resolved. 
 
 
