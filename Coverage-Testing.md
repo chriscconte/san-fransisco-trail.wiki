@@ -12,6 +12,175 @@ Finally a large source of untested code was within io.js, our router. Fundamenta
 
 ## Ending Coverage Report
 
+```dyn-160-39-142-41:san-fransisco-trail Chris$ npm run cover
+
+> san-fransisco-trail@1.0.0 cover /Users/Chris/Google Drive/san-fransisco-trail
+> istanbul cover ./node_modules/mocha/bin/_mocha -- -R spec
+
+
+
+Running on port  8000
+  GameControlller
+    constructor
+      ✓ should construct using given configuration
+      ✓ should construct using given default configuration
+    setName method
+      ✓ should set player's name
+      ✓ should not set player's name if invalid input
+    increment level method
+      ✓ should incrament properly
+    set wallet method
+      ✓ should mute wallet properly
+    set phase method
+      ✓ should set phase to invest properly
+      ✓ should set phase to hunt properly
+      ✓ should set phase to no phase properly
+    get data to post should format properly
+      ✓ should return object when dead
+      ✓ should return nothing when alive
+
+  Game Server
+10 Dec 22:37:32 - Client has connected: gbc7jJ7ngexjWGeoAAAA
+    ✓ Should instantiate a game when a new user connects (163ms)
+10 Dec 22:37:32 - Client has connected: sfDNtmEXhqUxPpHQAAAB
+10 Dec 22:37:32 - Client has connected: uMPTZ1xezYd9vb-8AAAC
+    ✓ Should Handle multiple users (123ms)
+10 Dec 22:37:33 - Client has connected: rcf3Jo9tlA_lWjyaAAAD
+    ✓ Should be able to set player name
+10 Dec 22:37:33 - Client has connected: SmTiWSY3lOWbRL8wAAAE
+    ✓ Should be able to buy stock (112ms)
+10 Dec 22:37:33 - Client has connected: iKMW5qcWEY4tjjB3AAAF
+    ✓ Should be not be able to sell stock (108ms)
+10 Dec 22:37:33 - Client has connected: PhkBvOWBakiU3o-GAAAG
+    ✓ Should be able to sell stock they bought (113ms)
+10 Dec 22:37:33 - Client has connected: gWz0T3w0skAHdVA0AAAH
+onStartHunt
+    ✓ Should begin to receive words after start hunt
+10 Dec 22:37:33 - Client has connected: nb4jZyrD8SykthreAAAI
+onStartHunt
+onTestWord
+    ✓ Should to receive an incorrect after guessing wrong
+10 Dec 22:37:33 - Client has connected: sxSRZReSqtXMGmojAAAJ
+onStartHunt
+onTestWord
+    ✓ Should to receive an correct after guessing right
+10 Dec 22:37:33 - Client has connected: ePB_R0IDeG2z1CRoAAAK
+    ✓ Should be able to fetch the leaderboard
+10 Dec 22:37:33 - Client has connected: bYX71uKh293uIO17AAAL
+    ✓ Should be able to fetch the leaderboard
+test
+null
+
+  Hunt Phase
+    constructor
+      ✓ Should instantiate with proper config
+    "startHunt" method
+      ✓ should begin the Hunt
+    "newWord" method
+      ✓ Should generate a New Word
+      ✓ Should not repeat any words
+    "isCorrect" method
+      ✓ should return correct score if correct
+      ✓ should return 0 if incorrect 
+      ✓ should die if enough words are incorrect
+      ✓ should advance if enough words are correct
+      ✓ should not award points to multiple correct guesses for the same iteration
+
+  InvestPhase
+    constructor
+      ✓ should construct using given configuration
+    BuyStock
+      ✓ should properly buy a stock
+      ✓ should not be able to buy more stocks than wallet amount allows
+    SellStock
+      ✓ should properly sell a stock
+      ✓ should not be able to sell more stocks than you have
+    addPoint
+      ✓ should set addPoint shoudl return new stockPrice b/t 0-1000
+    startInvest
+      ✓ should set begin to true
+    endInvest
+      ✓ should set finished to false
+    Wallet Deduction
+      ✓ should decrement wallet by stockPrice
+    Wallet Addtion
+      ✓ should increment wallet by stockPrice after decrementing by stockPrice
+
+  Leaderboard
+    constructor
+      ✓ should have possibility to take RedisClient instance
+    "add" method
+      ✓ should put "member1" with score 30 to the 0 position
+      ✓ should put "member2" with score 20 to the 1 position
+      ✓ should put "member3" with score 10 to the 2 position
+      ✓ should put "member3" with score 40 to the 0 position
+      ✓ shoud take "callback" argument as optional
+      ✓ addIn method should do the same but with another leaderboard
+    "incr" method
+      ✓ should add members if they don't exist
+      ✓ should increment members' score if they do exist
+      ✓ should decrement members' score if score value is negative
+      ✓ should keep correct members order
+      ✓ shoud take "callback" argument as optional
+      ✓ incrIn method should do the same but with another leaderboard
+    "rank" method
+      ✓ should return correct rank #1
+      ✓ should return correct rank #2
+      ✓ should return correct rank #3
+      ✓ should return -1 if member isn't in the leaderboard
+      ✓ rankIn method should do the same but with another leaderboard
+    "list" method
+      ✓ should return correct list #1
+      ✓ should return correct list #2
+      ✓ should return correct list #3
+      ✓ should return correct number of entries for the page 0
+      ✓ should return correct number of entries for the page 1
+      ✓ listIn method should do the same but with another leaderboard
+    "score" method
+      ✓ should return correct score #1
+      ✓ should return correct score #2
+      ✓ should return correct score #3
+      ✓ score should be typeof number
+      ✓ should return -1 if member isn't in the leaderboard
+      ✓ scoreIn method should do the same but with another leaderboard
+    "rm" method
+      ✓ should remove member from the leaderboard #1
+      ✓ should remove member from the leaderboard #2
+      ✓ should remove member from the leaderboard #3
+      ✓ should remove member from the leaderboard #4
+      ✓ shoud take "callback" argument as optional
+      ✓ rmIn method should do the same but with another leaderboard
+    "at" method
+      ✓ should return correct member #1
+      ✓ should return correct member #2
+      ✓ returned score should be typeof number
+      ✓ should return null if member is not found
+      ✓ atIn method should do the same but with another leaderboard
+    "total" method
+      ✓ should return correct number of members
+      ✓ totalIn method should do the same but with another leaderboard
+    Options
+      "pageSize"
+        ✓ should set specified number of entries for a page
+      "reverse"
+        ✓ should make "list" method return results in reverse order
+        ✓ should make "rank" method return results in reverse order
+        ✓ should make "at" method return results in reverse order
+
+
+  88 passing (890ms)
+
+=============================================================================
+Writing coverage object [/Users/Chris/Google Drive/san-fransisco-trail/coverage/coverage.json]
+Writing coverage reports at [/Users/Chris/Google Drive/san-fransisco-trail/coverage]
+=============================================================================
+
+=============================== Coverage summary ===============================
+Statements   : 90.25% ( 287/318 ), 14 ignored
+Branches     : 75.76% ( 50/66 ), 7 ignored
+Functions    : 90% ( 54/60 )
+Lines        : 91.11% ( 287/315 )
+================================================================================```
 
 ## Current Coverage Report
 
