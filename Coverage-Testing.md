@@ -12,7 +12,7 @@ Finally a large source of untested code was within io.js, our router. Fundamenta
 
 ## Ending Coverage Report
 
-`dyn-160-39-142-41:san-fransisco-trail Chris$ npm run cover
+```dyn-160-39-142-41:san-fransisco-trail Chris$ npm run cover
 
 > san-fransisco-trail@1.0.0 cover /Users/Chris/Google Drive/san-fransisco-trail
 > istanbul cover ./node_modules/mocha/bin/_mocha -- -R spec
@@ -180,7 +180,7 @@ Statements   : 90.25% ( 287/318 ), 14 ignored
 Branches     : 75.76% ( 50/66 ), 7 ignored
 Functions    : 90% ( 54/60 )
 Lines        : 91.11% ( 287/315 )
-================================================================================`
+================================================================================```
 
 ## Current Coverage Report
 
