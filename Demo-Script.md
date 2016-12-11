@@ -1,6 +1,6 @@
 ###SCRIPT
 
-#### commit used
+#### commit used (tag)
 
 https://github.com/chriscconte/san-fransisco-trail/tree/27e5fa9fb31de9357c4228eccddce921cb00e954
 
