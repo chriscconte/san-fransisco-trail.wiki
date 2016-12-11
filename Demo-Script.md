@@ -2,7 +2,7 @@
 
 #### commit used
 
-https://github.com/chriscconte/san-fransisco-trail/commit/27e5fa9fb31de9357c4228eccddce921cb00e954
+https://github.com/chriscconte/san-fransisco-trail/tree/27e5fa9fb31de9357c4228eccddce921cb00e954
 
 Kaveh: 
 
