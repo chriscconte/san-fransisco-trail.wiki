@@ -12,7 +12,8 @@ Finally a large source of untested code was within io.js, our router. Fundamenta
 
 ## Ending Coverage Report
 
-```dyn-160-39-142-41:san-fransisco-trail Chris$ npm run cover
+```
+dyn-160-39-142-41:san-fransisco-trail Chris$ npm run cover
 
 > san-fransisco-trail@1.0.0 cover /Users/Chris/Google Drive/san-fransisco-trail
 > istanbul cover ./node_modules/mocha/bin/_mocha -- -R spec
