@@ -1,6 +1,7 @@
 SCRIPT
 
 Kaveh: 
+
 -So its 4 am and you’re in butler. You’re wired out of your mind on caffeine and you want to procrastinate. Did I mention you’re a finance fiend; so playing 2048 won’t satisfy you. 
 
 -So what do you turn to, the San Francisco Trail. Here is the premise: So you're a young, hip, tech-head who is fresh out of college, and you have no idea what to do. Armed with the little cash you have saved up from your summer internships (well, what you haven't spent on Soylent and Hoodies), you head out west in search of greater pastures. And thus you have put yourself on the SF trail! Invest your money in the stocks of new and emerging tech companies, then hunt and acquire those same companies. You need to be quick. So keep your eyes open!
@@ -12,14 +13,17 @@ Kaveh:
 -We start by clicking start game; now I’m gonna let Chris take over here because I have the hand-eye coordination of a toddler. 
 
 Chris:
+
 -So let’s buy and sell some stocks.
 
 [Begin invest phase]
 
 [Talk about all the animations and sound effects]
+
 -You can see how when we buy a stock there is that pretty little animation 
 
 [Make some jokes about volatility in the market]
+
 -As you can see the market is quite volatile! Not as volatile as 2008 though I promise. Also no we do NOT allow people to cheat with high frequency traders or any kind of that nonsense. Everything here is being done with server-client side communication, through the use of sockets. So no malicious behavior is possible.
 
 -Back to the game! The trick is to get the stocks as they go on an upward tick.
