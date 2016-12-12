@@ -20,46 +20,46 @@ Kaveh:
 
 Chris:
 
--So let’s buy and sell some stocks.
+- So let’s buy and sell some stocks.
 
 [Begin invest phase]
 
 [Talk about all the animations and sound effects]
 
--You can see how when we buy a stock there is that pretty little animation 
+- You can see how when we buy a stock there is that pretty little animation 
 
 [Make some jokes about volatility in the market]
 
--As you can see the market is quite volatile! Not as volatile as 2008 though I promise. Also no we do NOT allow people to cheat with high frequency traders or any kind of that nonsense. Everything here is being done with server-client side communication, through the use of sockets. So no malicious behavior is possible. 
+- As you can see the market is quite volatile! Not as volatile as 2008 though I promise. Also no we do NOT allow people to cheat with high frequency traders or any kind of that nonsense. Everything here is being done with server-client side communication, through the use of sockets. So no malicious behavior is possible. 
 
--Back to the game! The trick is to get the stocks as they go on an upward tick.
+- Back to the game! The trick is to get the stocks as they go on an upward tick.
 
--BUY LOW, SELL HIGH, that’s the motto
+- BUY LOW, SELL HIGH, that’s the motto
 
--The next part of the game is the coding phase. This is where we sell our skills coding for whoever will take us in. It's a tough business, especially with there being more startups than steel on the golden gate bridge. While you're coding, you're losing money. Each new word costs $100 and a mistake costs ten times that. Code enough words and soon enough you will hit your next investment round. 
+- The next part of the game is the coding phase. This is where we sell our skills coding for whoever will take us in. It's a tough business, especially with there being more startups than steel on the golden gate bridge. While you're coding, you're losing money. Each new word costs $100 and a mistake costs ten times that. Code enough words and soon enough you will hit your next investment round. 
 
--So lets get to it.
+- So lets get to it.
 
--For every word you type in, if you get it incorrect, you had better get ready to lose money. You need to type in enough words correctly to get to the next round (usually around 10). These words are all company names. If you pass the hunt, you will make it to the next round. 
+- For every word you type in, if you get it incorrect, you had better get ready to lose money. You need to type in enough words correctly to get to the next round (usually around 10). These words are all company names. If you pass the hunt, you will make it to the next round. 
 
--We are like Peter Thiel looking for good companies, except we only pick winners.
+- We are like Peter Thiel looking for good companies, except we only pick winners.
 
 [Pass the Hunt]
 
--And we have passed the hunt! Now you see we will go to the next round. The next round begins with another invest phase. As you can see our wallet and score are preserved.
+- And we have passed the hunt! Now you see we will go to the next round. The next round begins with another invest phase. As you can see our wallet and score are preserved.
 
  [Loop this once more; we make it through the invest phase and then we fail the hunt phase]
 
--Ohhh no, we entered in too many words incorrectly. We have failed the hunt! But now we can post to the leaderboard for bragging rights. 
+- Ohhh no, we entered in too many words incorrectly. We have failed the hunt! But now we can post to the leaderboard for bragging rights. 
 
--Let’s enter my name.
+- Let’s enter my name.
 
 [Enter name into leaderboard, then close the app]
 
--Let’s re-open the app now. 
+- Let’s re-open the app now. 
 
 [Open the app]
 
--And now as you can see when we restart the app, my name is still there on the leaderboards. It’s all there for bragging rights. 
+- And now as you can see when we restart the app, my name is still there on the leaderboards. It’s all there for bragging rights. 
 
 
