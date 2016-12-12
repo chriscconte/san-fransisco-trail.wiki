@@ -5,12 +5,15 @@
 https://github.com/chriscconte/san-fransisco-trail/tree/27e5fa9fb31de9357c4228eccddce921cb00e954
 
 Kaveh: 
+- The story of our application is a reflection of our semester's work in the world of software engineering. As a group of five, Kaveh and I were members of TeamEtrader, building a trading platform. 
+ 
+- So its 4 am and you’re in Butler Library, on a wooden chair with minimal lumbar support. It's been a while since you've slept, but the thin layer of cold sweat on your brow, the harsh fluorescent lighting and the sense of impending doom has you wide awake. As you scribble down the last line of your proof, you exhale. Time for a break, you say. 2048 has been your go-to, a fast paced, arcade style game that is easy to get the hang of, and doesn't take long. You don't need strategy, nostalgia and clicking is what you desire. 
 
--So its 4 am and you’re in butler. You’re wired out of your mind on caffeine and you want to procrastinate. Did I mention you’re a finance fiend; so playing 2048 won’t satisfy you. 
+- It's time for something new. A game that you can play online, and compete for high scores against your friends. A game that allows you to see into your own future, coding in the wild world of San Fransisco. 
 
--So what do you turn to, the San Francisco Trail. Here is the premise: So you're a young, hip, tech-head who is fresh out of college, and you have no idea what to do. Armed with the little cash you have saved up from your summer internships (well, what you haven't spent on Soylent and Hoodies), you head out west in search of greater pastures. And thus you have put yourself on the SF trail! Invest your money in the stocks of new and emerging tech companies, then hunt and acquire those same companies. You need to be quick. So keep your eyes open!
+- Fast Forward 5 years: So you're a young, hip, tech-head who is fresh out of college, and you have no idea what to do. Armed with the little cash and equity you have from your summer internships (well, what you haven't spent on Soylent and Hoodies), you head out west in search of greater pastures. And thus you have put yourself on the SF trail! Invest your money in the stocks of new and emerging tech companies, then hunt and acquire those same companies. You need to be quick. So keep your eyes open!
 
--In our game you start armed with $5000. Your task is to grow that sum as large as you can. You do this by investing in companies’ stocks. You can buy and sell the stocks as the price fluctuates. You’ve gotta know how to play the market.
+- The game begins when the first company you worked at IPO's. Time for some fast trading, in order to pay off all of that time coding at those lean startups with only enough salary to pay for some ramen noodles.
 
 -So lets get to it
 
@@ -28,13 +31,13 @@ Chris:
 
 [Make some jokes about volatility in the market]
 
--As you can see the market is quite volatile! Not as volatile as 2008 though I promise. Also no we do NOT allow people to cheat with high frequency traders or any kind of that nonsense. Everything here is being done with server-client side communication, through the use of sockets. So no malicious behavior is possible.
+-As you can see the market is quite volatile! Not as volatile as 2008 though I promise. Also no we do NOT allow people to cheat with high frequency traders or any kind of that nonsense. Everything here is being done with server-client side communication, through the use of sockets. So no malicious behavior is possible. 
 
 -Back to the game! The trick is to get the stocks as they go on an upward tick.
 
 -BUY LOW, SELL HIGH, that’s the motto
 
--The next part of the game is the hunt phase. This is where we hunt for new investment opportunities; much like venture capitalists in valley would do when in search for the greatest investment opportunities. We hunt for companies by typing in their names correctly. This phase of the game is key. To make it to the next level of the game, you HAVE TO PASS. 
+-The next part of the game is the coding phase. This is where we sell our skills coding for whoever will take us in. It's a tough business, especially with there being more startups than steel on the golden gate bridge. While you're coding, you're losing money. Each new word costs $100 and a mistake costs ten times that. Code enough words and soon enough you will hit your next investment round. 
 
 -So lets get to it.
 
