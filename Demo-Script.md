@@ -1,8 +1,7 @@
 ###SCRIPT
 
 #### commit used (tag)
-
-https://github.com/chriscconte/san-fransisco-trail/tree/27e5fa9fb31de9357c4228eccddce921cb00e954
+https://github.com/chriscconte/san-fransisco-trail/tree/d3d5d60c3b27a7419c65bc8ed1f7e6b1a1e52b26
 
 Kaveh: 
 - The story of our application is a reflection of our semester's work in the world of software engineering. As a group of five, Kaveh and I were members of TeamEtrader, building a trading platform. 
